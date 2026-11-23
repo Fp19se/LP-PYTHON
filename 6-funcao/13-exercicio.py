@@ -23,11 +23,11 @@ print('= SOLICITANDO DADOS =')
 while True:
     for i in range(quantidade):
         nota = float(input(f'Digite sua {i+1}ª nota: '))
-        if nota >= 0 and nota <= 10:
-            vetor_nota.append(nota)
-            break
-        else:
-            print('Nota inválida, tente novamente!\n')
+    if nota >= 0 and nota <= 10:
+        vetor_nota.append(nota)
+        break
+    else:
+        print('Nota inválida, tente novamente!\n')
 
 
 media = calcular_notas(vetor_nota)

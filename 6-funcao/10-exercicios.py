@@ -4,10 +4,10 @@ os.system('cls')
 
 def inflacao(preco):
     if preco < 100:
-        resultado = (preco * 0.10) + preco
+        resultado = preco * 1.10
         print(f'O valor total do produto é: R${resultado}')
     else:
-        resultado = (preco * 0.20) + preco
+        resultado = preco * 1.20
         print(f'O valor total do produto é: R${resultado}')
     return
 
