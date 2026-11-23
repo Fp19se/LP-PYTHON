@@ -8,15 +8,15 @@ os.system('cls')
 @dataclass
 class Cliente:
     nome: str
-    telefone: int
+    telefone: str
     email: str
 lista_cliente = []
 
 print('SOLICITANDO DADOS')
 for i in range(2):
     dados_dos_clientes = Cliente(
-        nome= (input('\nDigite seu nome: ')),
-        telefone= int(input('Digite número de telefone: ')),
+        nome= input('\nDigite seu nome: '),
+        telefone= input('Digite número de telefone: '),
         email= input('Digite seu e-mail: ')
     )
     lista_cliente.append(dados_dos_clientes)
