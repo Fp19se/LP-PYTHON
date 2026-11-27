@@ -22,4 +22,10 @@ with open(arquivo, 'r') as arquivo_fornecedores:
             endereco=endereco
         ))
 
-print('Fornecedor salvo com sucesso! \n')
+print('Exibindo dados dos clientes: ')
+for fornecedor in lista_fornecedores:
+    print(f'Nome: {fornecedor.nome}')
+    print(f'Telefone: {fornecedor.email}')
+    print(f'E-mail: {fornecedor.telefone}')
+    print(f'Endereço: {fornecedor.endereco}')
+    print('===========================')
