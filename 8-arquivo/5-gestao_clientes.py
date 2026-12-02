@@ -11,27 +11,28 @@ class Cliente:
     nome: str
     email: str
     telefone: str
-
-# FUNÇÃO PARA SALVAR OS DADOS DOS CLIENTES NO ARQUIVO GESTAO_CLIENTES.CSV.
+   
+# FUNÇÃO PARA SALVAR OS DADOS DOS CLIENTE NO ARQUIVO GESTAO_CLIENTES.CSV.
 def salvar_cliente():
-    print('\n== CADASTRA CLIENTE ==')
+    print('== CADASTRAR CLIENTE ==')
     try:
         cadastrar = Cliente(
-            nome=input('Digite seu nome: '),
-            email=input('Digite seu e-mail: '),
-            telefone=input('Digite seu telefone: ')
+        nome=input('Digite seu nome: '),
+        email=input('Digite seu e-mail: '),
+        telefone=input('Digite seu telefone: ')
     )
-    
+       
         with open(ARQUIVO, 'a') as arquivo_clientes:
-            arquivo_clientes.write(f'{cadastrar.nome}, {cadastrar.email}, {cadastrar.telefone})
+            arquivo_clientes.write(f'{cadastrar.nome}, {cadastrar.email}, {cadastrar.telefone}\n')
         print('Cliente cadastrado com sucesso!')
     except ValueError:
-        print('Algum dado informado não está, tente novamente!')
-# FUNÇÃO PARA ACESSAR OS DADOS DE TODOS OS CLIENTES NO ARQUIVO GESTAO_CLIENTES.CSV
+        print('Algum dado informado não está correto, tente novamente!')
+   
+# FUNÇÃO PARA ACESSAR OS DADOS DE TODOS OS CLIENTES NO ARQUIVO GESTAO_CLIENTES.CSV.
 def mostrar_todos_clientes():
-    try
-        print('\n== TODOS OS CLIENTES ==')
-            lista_clientes = []
+    try:
+        print('== TODOS OS CLIENTES ==')
+        lista_clientes = []
         with open(ARQUIVO, 'r') as arquivo_clientes:
             for linha in arquivo_clientes:
                 nome, email, telefone = linha.strip().split(',')
@@ -42,9 +43,10 @@ def mostrar_todos_clientes():
             print(f'Telefone: {cliente.telefone}')
             print('===============================')
     except FileNotFoundError:
-    print('Não foram inseridos')
+        print('Não foram inseridos dados.')
+       
 
-# MENU DO PROGRAMA
+# MENU DO PROGRAMA.
 while True:
     print('''
 === GESTÃO DE CLIENTES ===
@@ -54,7 +56,7 @@ while True:
 ''')
     try:
         opcao = int(input('Digite a opção desejada: '))
-
+       
         print()
         match opcao:
             case 1:
@@ -64,9 +66,10 @@ while True:
             case 3:
                 exit()
             case _:
-                print('\nOpção inválida, tente novamente!')
+               
+                print('Opção inválida, tente novamente!')
     except ValueError:
-        print('Formato errado de resposta, tente novamente...')
-
+        print('Digite apenas um número, tente novemante...')
+       
     input('Pressione uma tecla para continuar...')
     os.system('cls')
