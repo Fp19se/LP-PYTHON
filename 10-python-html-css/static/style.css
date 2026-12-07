@@ -1,0 +1,19 @@
+/* ZERAR AS CONFIGURAÇÕES DO NAVEGADOR. */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* MUDA SOMENTE O TÍTULO. */
+h1 {
+    font-size: 40px;
+    font-family: Verdana;
+    color: blue;
+}
+
+/* AFETA SOMENTE O TEXTO NO PARÁGRAFO. */
+p {
+    font-size: 14px;
+    color: red;
+}
