@@ -1,6 +1,6 @@
 /* RESET DO NAVEGADOR */
 * {
-    margin: 0;
+    margin: 10;
     padding: 0;
     box-sizing: border-box;
 }
@@ -13,14 +13,14 @@ h1 {
 
 img {
     display: flex;
-    max-width:100%;
+    max-width:80%;
     height: auto;
     margin: 5px auto;
 }
 
 p {
     text-align: center;
-    font-size: 15px;
+    font-size: 20px;
     color: blue;
 }
 
@@ -32,8 +32,31 @@ footer {
 }
 
 nav {
-    text-align: center;
+    text-align: left;
     position: fixed;
     width: 100%;
     top: 0;
+}
+
+body {
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.body-index {
+    background-image: url(../static/background.jpg);
+}
+
+.body-produtos {
+    background-image: url(../static/background.jpg);
+}
+
+.body-servicos {
+    background-image: url(../static/background.jpg);
+}
+
+.body-sobre {
+    background-image: url(../static/background.jpg);
 }
